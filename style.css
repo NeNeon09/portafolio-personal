@@ -250,7 +250,6 @@ header nav a:hover {
     margin: 0 10px;
 }
 
-/* Estilo para el enlace de GitHub */
 .github-link {
     display: inline-flex;
     align-items: center;
@@ -263,15 +262,13 @@ header nav a:hover {
     color: var(--color-acento);
 }
 
-/* Ajuste del tamaño del ícono */
 .github-icon {
-    width: 12px; /* Tamaño más pequeño */
+    width: 12px; 
     height: 12px;
-    margin-right: 5px; /* Espacio entre el ícono y el texto */
-    fill: currentColor; /* Hereda el color del texto */
+    margin-right: 5px; 
+    fill: currentColor; 
 }
 
-/* Estilo para los enlaces de redes sociales */
 .redes a {
     display: inline-flex;
     align-items: center;
@@ -285,11 +282,11 @@ header nav a:hover {
     color: var(--color-acento);
 }
 
-/* Estilo para los íconos */
+
 .icon {
-    width: 16px; /* Tamaño pequeño para los íconos */
+    width: 16px; 
     height: 16px;
-    margin-right: 5px; /* Espacio entre el ícono y el texto */
+    margin-right: 5px; 
     vertical-align: middle;
 }
 
@@ -315,4 +312,5 @@ header nav a:hover {
     .servicios {
         flex-direction: column;
     }
+
 }
