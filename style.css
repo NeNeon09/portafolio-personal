@@ -149,6 +149,12 @@ header nav a:hover {
 .servicios .servicio {
     margin: 20px 0;
 }
+.boton_ad{
+    display: inline-block;
+    background-color: var(--color-acento);
+    text-decoration: none;
+    padding: 10px 15px;
+}
 
 /* Sección de portafolio */
 .portafolio {
